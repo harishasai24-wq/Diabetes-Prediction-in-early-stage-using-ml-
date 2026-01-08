@@ -1,19 +1,8 @@
-<<<<<<< HEAD
-gi
 # Diabetes Prediction with AI
-
-
-![app.gif](image/app.gif)
-
-
 This project demonstrates a machine learning solution for predicting diabetes based on user-provided health data. The application uses **Streamlit** for an interactive web interface and advanced interpretability tools like SHAP and permutation importance to explain model predictions.
 
 ## Live Demo
-
 Check out the live application: [Diabetes Prediction App](https://diabetes-prediction-uz.streamlit.app/)
-
----
-
 ## Table of Contents
 1. [Overview](#overview)
 2. [Dataset](#dataset)
@@ -257,18 +246,11 @@ Contributions are welcome! Follow these steps:
 4. Submit a pull request.
 
 ---
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-
 ## Contacts
 
 If you have any questions or suggestions, please contact:
-- Email: uznetdev@gmail.com
-- GitHub Issues: [Issues section](https://github.com/UznetDev/Diabetes-Prediction/issues)
-- GitHub Profile: [UznetDev](https://github.com/UznetDev/)
+- Email: harishsavlagi64@gmail.com
+
 - Telegram: [UZNet_Dev](https://t.me/UZNet_Dev)
 - Linkedin: [Abdurakhmon Niyozaliev](https://www.linkedin.com/in/uznetdev/)
 
@@ -277,5 +259,6 @@ If you have any questions or suggestions, please contact:
 =======
 # Diabetes-Prediction-in-early-stage-using-ml-
 >>>>>>> 5d8c9d921f2e8dc96e403ac2faa6c17939e37b53
-#   D i a b e t e s - P r e d i c t i o n - i n - e a r l y - s t a g e - u s i n g - m l - f i n a l  
+#   D i a b e t e s - P r e d i c t i o n - i n - e a r l y - s t a g e - u s i n g - m l - f i n a l 
+ 
  
