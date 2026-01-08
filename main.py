@@ -2,6 +2,11 @@ from function.function import *
 import streamlit as st
 from loader import page_icon
 
+import mlflow
+
+mlflow.set_tracking_uri("file:./mlruns")
+mlflow.set_experiment("Streamlit-ML-Project")
+
 
 st.set_page_config(
     page_title="Diabetes Prediction with AI",
