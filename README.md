@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 gi
 # Diabetes Prediction with AI
 
@@ -273,3 +274,8 @@ If you have any questions or suggestions, please contact:
 
 
 ### <i>Thank you for your interest in the project!</i>
+=======
+# Diabetes-Prediction-in-early-stage-using-ml-
+>>>>>>> 5d8c9d921f2e8dc96e403ac2faa6c17939e37b53
+#   D i a b e t e s - P r e d i c t i o n - i n - e a r l y - s t a g e - u s i n g - m l - f i n a l  
+ 
